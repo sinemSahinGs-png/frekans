@@ -19,9 +19,9 @@ export default async function HomePage() {
     address: {
       "@type": "PostalAddress",
       streetAddress: cms.contact.address.replace(/\n/g, ", "),
-      addressLocality: "Besiktas",
+      addressLocality: "Kagithane",
       addressRegion: "Istanbul",
-      postalCode: "34335",
+      postalCode: "34403",
       addressCountry: "TR",
     },
     url: site.domain,

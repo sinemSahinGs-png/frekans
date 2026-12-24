@@ -6,13 +6,13 @@ export const site = {
   phoneHref: "tel:+902122724363",
   emailHref: "mailto:info@frekanslab.com",
   addressLines: [
-    "Mecidiye Mah. Bestekar Şevki Bey Sokak",
-    "No:36/2",
-    "Balmumcu 34335",
-    "Beşiktaş / İSTANBUL / TÜRKİYE",
+    "Hürriyet Mahallesi",
+    "Parlar Sokak No: 14/B",
+    "Çağlayan 34403",
+    "Kağıthane / İSTANBUL / TÜRKİYE",
   ],
   mapsQuery:
-    "Mecidiye Mah. Bestekar Şevki Bey Sokak No:36/2 Balmumcu Beşiktaş İstanbul",
+    "Hürriyet Mahallesi Parlar Sokak No: 14/B Çağlayan Kağıthane İstanbul",
   domain: "https://frekanslab.com.tr",
   nav: [
     { href: "/urunler", label: "ÜRÜNLER" },

@@ -5,8 +5,8 @@ export const defaultCms: CmsContent = {
     legalName: "FREKANS TEKNİK CİHAZLAR LTD. ŞTİ.",
     email: "info@frekanslab.com",
     phone: "+90 (212) 272 43 63",
-    address: "Mecidiye Mah. Bestekar Şevki Bey Sokak\nNo:36/2\nBalmumcu 34335\nBeşiktaş / İSTANBUL / TÜRKİYE",
-    mapsQuery: "Mecidiye Mah. Bestekar Şevki Bey Sokak No:36/2 Balmumcu Beşiktaş İstanbul",
+    address: "Hürriyet Mahallesi\nParlar Sokak No: 14/B\nÇağlayan 34403\nKağıthane / İSTANBUL / TÜRKİYE",
+    mapsQuery: "Hürriyet Mahallesi Parlar Sokak No: 14/B Çağlayan Kağıthane İstanbul",
   },
   hero: {
     eyebrow: "LABORATORY / PRECISION / SIGNAL",
@@ -90,7 +90,7 @@ export const defaultCms: CmsContent = {
     heading1: "Takım ruhu.",
     heading2: "Yapıcı yaklaşım.",
     body: "FREKANS TEKNİK CİHAZLAR LTD.ŞTİ takım ruhu çerçevesinde çalışanlarımıza verdiğimiz değer ile ekibimizin mutluluğunu sağlamaktır. Yansıması olarak da müşterilerimize her zaman güler yüzlü ve yapıcı yaklaşımlarla sorun gidermede yardımcı olmak temel felsefemizdir.",
-    extra: "Laboratuvar cihazları, teknik çözümler ve uygulama desteği alanında İstanbul Beşiktaş merkezli çalışırız.",
+    extra: "Laboratuvar cihazları, teknik çözümler ve uygulama desteği alanında İstanbul Kağıthane merkezli çalışırız.",
     image: "/about-frekans-lab.jpg",
   },
   contactCta: {
