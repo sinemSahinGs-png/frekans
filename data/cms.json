@@ -17,10 +17,26 @@
     "videoUrl": "/hero.mp4"
   },
   "intro": [
-    { "n": "01", "t": "Laboratuvar cihazları", "d": "Mevcut katalogdaki sistemler ve sarf çözümleri." },
-    { "n": "02", "t": "Teknik çözüm", "d": "İhtiyaca uygun cihaz ve uygulama yönlendirmesi." },
-    { "n": "03", "t": "Uygulama desteği", "d": "Kullanım ve süreç eşliğinde teknik iletişim." },
-    { "n": "04", "t": "Satış sonrası destek", "d": "Kurulum, bakım ve teknik servis yaklaşımı." }
+    {
+      "n": "01",
+      "t": "Laboratuvar cihazları",
+      "d": "Mevcut katalogdaki sistemler ve sarf çözümleri."
+    },
+    {
+      "n": "02",
+      "t": "Teknik çözüm",
+      "d": "İhtiyaca uygun cihaz ve uygulama yönlendirmesi."
+    },
+    {
+      "n": "03",
+      "t": "Uygulama desteği",
+      "d": "Kullanım ve süreç eşliğinde teknik iletişim."
+    },
+    {
+      "n": "04",
+      "t": "Satış sonrası destek",
+      "d": "Kurulum, bakım ve teknik servis yaklaşımı."
+    }
   ],
   "products": [
     {
@@ -68,11 +84,31 @@
   ],
   "applicationsHeading": "Numune, hazırlık, analiz, sonuç.",
   "applications": [
-    { "slug": "analitik", "title": "Analitik Laboratuvarlar", "text": "Cihaz, su ve soğutma ihtiyaçları için teknik çözüm ve uygulama desteği." },
-    { "slug": "arastirma", "title": "Üniversiteler ve Araştırma", "text": "Araştırma altyapısına uygun laboratuvar teknolojisi ve satış sonrası destek." },
-    { "slug": "endustri", "title": "Endüstriyel Laboratuvarlar", "text": "Üretim ve proses laboratuvarları için cihaz ve sarf malzeme yaklaşımı." },
-    { "slug": "kalite", "title": "Kalite Kontrol", "text": "Ölçüm ve analiz süreçlerinde güvenilir ekipman ve uygulama eşliği." },
-    { "slug": "xrf", "title": "XRF Uygulamaları", "text": "Eritiş kimyasalları ve XRF odaklı sarf çözümleri." }
+    {
+      "slug": "analitik",
+      "title": "Analitik Laboratuvarlar",
+      "text": "Cihaz, su ve soğutma ihtiyaçları için teknik çözüm ve uygulama desteği."
+    },
+    {
+      "slug": "arastirma",
+      "title": "Üniversiteler ve Araştırma",
+      "text": "Araştırma altyapısına uygun laboratuvar teknolojisi ve satış sonrası destek."
+    },
+    {
+      "slug": "endustri",
+      "title": "Endüstriyel Laboratuvarlar",
+      "text": "Üretim ve proses laboratuvarları için cihaz ve sarf malzeme yaklaşımı."
+    },
+    {
+      "slug": "kalite",
+      "title": "Kalite Kontrol",
+      "text": "Ölçüm ve analiz süreçlerinde güvenilir ekipman ve uygulama eşliği."
+    },
+    {
+      "slug": "xrf",
+      "title": "XRF Uygulamaları",
+      "text": "Eritiş kimyasalları ve XRF odaklı sarf çözümleri."
+    }
   ],
   "services": {
     "title": "Teknik destek cihaz kadar önemlidir.",
